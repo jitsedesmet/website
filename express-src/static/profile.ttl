@@ -231,6 +231,51 @@ This improvement simplifies client-side data management while maintaining flexib
       ] ;
     schema:datePublished "2026-05-10"^^xsd:date .
 
+<https://www.rubensworks.net/publications/maes_sage_srl_2026/#publication>
+    a schema:ScholarlyArticle, schema:CreativeWork ;
+    schema:creator :me ; foaf:maker :me ; schema:author :me ;
+    schema:name "Does SRL Pave the Road to Explainable Reasoning? Lessons Learned from an Implementer’s Perspective"@en ;
+    schema:abstract """The Shape Rules Language (SRL) Working Draft defines how to derive new RDF triples from an RDF graph using inference rules.
+    Each rule matches graph patterns and instantiates triple templates whose output feeds into validation pipelines, SPARQL queries, or further inference.
+    RDF reasoning has traditionally relied on fixed entailment regimes (RDFS, OWL), rule-based ad-hoc languages such as N3, or other implementation-specific solutions without a shared standard.
+    SRL introduces user-defined production rules with a defined grammar, dependency analysis, execution ordering, and termination guarantees.
+    However, no authoritative implementation exists, leaving practitioners with little guidance on how to build a conformant engine or on what problems the language can solve.
+    We implemented two SRL engines and evaluated both on classical RDF reasoning tasks for soundness, completeness, and speed.
+    The first reuses an existing SPARQL query engine and its query parser; the second is a dedicated engine.
+    The SPARQL-based engine reused an existing modular parser for query construction and SPARQL CONSTRUCT for triple production, reducing engine-specific work.
+    The dedicated engine was two to six times faster, the gap widening as rule sets grow.
+    Both engines were validated against the SRL conformance test suite, supplemented by additional use-case-driven tests.
+    A usable SRL engine can be built inexpensively on top of a SPARQL engine, with a moderate speed trade-off that a dedicated implementation recovers.
+    Despite the specification's immaturity, the language already supports practically useful reasoning tasks."""@en ;
+    schema:contributor knows: ;
+    schema:about dbp:Semantic_Web ;
+    bibframe:contribution [
+          a bibframe:Contribution ;
+          bibframe:agent <https://dblp.org/pid/360/1143> ;
+          vivo:rank 0 ;
+      ], [
+          a bibframe:Contribution ;
+          bibframe:agent <https://data.knows.idlab.ugent.be/person/bryanelliotttam/#me> ;
+          vivo:rank 1 ;
+      ], [
+          a bibframe:Contribution ;
+          bibframe:agent :me ;
+          vivo:rank 2 ;
+      ], [
+          a bibframe:Contribution ;
+          bibframe:agent <https://josd.github.io/card.ttl#me> ;
+          vivo:rank 3 ;
+      ], [
+          a bibframe:Contribution ;
+          bibframe:agent <https://pietercolpaert.be/#me> ;
+          vivo:rank 4 ;
+      ], [
+          a bibframe:Contribution ;
+          bibframe:agent <https://www.rubensworks.net/#me> ;
+          vivo:rank 5 ;
+      ] ;
+    schema:datePublished "2026-09-03"^^xsd:date .
+
 <https://2026-icwe-poster.jitsedesmet.be/>
     a schema:ScholarlyArticle, schema:CreativeWork ;
     schema:creator :me ; foaf:maker :me ; schema:author :me ;

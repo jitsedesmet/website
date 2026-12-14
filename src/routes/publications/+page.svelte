@@ -50,6 +50,25 @@ import ProjectGrid from "$lib/ProjectGrid.svelte";
         {/snippet}
     </LinkProjectBox>
     <LinkProjectBox
+            href="https://www.rubensworks.net/publications/maes_sage_srl_2026/"
+            title="Does SRL Pave the Road to Explainable Reasoning? Lessons Learned from an Implementer’s Perspective"
+    >
+        {#snippet info()}
+            Published in
+            <a href="https://ceur-ws.org/Vol-4292/">
+                Proceedings of the 1st International Workshop on Semantic Architectures for Governance and Explainability
+            </a>
+        {/snippet}
+        {#snippet additionalLinks()}
+            <IconsSvg name="filePDF" height="30px"
+                      arialLabel="read the paper on arXiv"
+                      href="https://arxiv.org/pdf/2609.03441"
+                      target="_blank"
+                      --color-hover="var(--color-tertiary)"
+            />
+        {/snippet}
+    </LinkProjectBox>
+    <LinkProjectBox
             href="https://2026-icwe-poster.jitsedesmet.be/"
             title="Client-Driven Offline-First RDF 1.2 using OR-Sets"
     >
