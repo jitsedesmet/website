@@ -54,9 +54,10 @@ import ProjectGrid from "$lib/ProjectGrid.svelte";
             title="Does SRL Pave the Road to Explainable Reasoning? Lessons Learned from an Implementer’s Perspective"
     >
         {#snippet info()}
-            Published in
-            <a href="https://ceur-ws.org/Vol-4292/">
-                Proceedings of the 1st International Workshop on Semantic Architectures for Governance and Explainability
+            In reply of
+            <a href="https://2026-eu.semantics.cc/">SEMANTiCS 2026</a>
+            <a href="https://sage2026workshop.github.io/sage2026/">
+                Workshop on Semantic Architectures for Governance and Explainability (SAGE)
             </a>
         {/snippet}
         {#snippet additionalLinks()}
