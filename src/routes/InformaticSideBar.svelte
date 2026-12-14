@@ -1,5 +1,5 @@
 <script lang="ts">
-    import IconsSvg from "$lib/IconsSvg.svelte";
+    import IconsSvg from "#lib/IconsSvg.svelte";
 </script>
 
 <!-- TODO: Just Shrink the sidebar to short info in mobile -->

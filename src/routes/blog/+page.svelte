@@ -1,6 +1,6 @@
 <script>
-import IconsSvg from "$lib/IconsSvg.svelte";
-import { blogPosts } from "$lib/blog-posts.js";
+import IconsSvg from "#lib/IconsSvg.svelte";
+import { blogPosts } from "#lib/blog-posts.js";
 
 const sorted = [...blogPosts].sort((a, b) => b.date.localeCompare(a.date));
 </script>

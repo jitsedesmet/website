@@ -1,7 +1,7 @@
 <script>
-import IconsSvg from "$lib/IconsSvg.svelte";
-import LinkProjectBox from "$lib/LinkProjectBox.svelte";
-import ProjectGrid from "$lib/ProjectGrid.svelte";
+import IconsSvg from "#lib/IconsSvg.svelte";
+import LinkProjectBox from "#lib/LinkProjectBox.svelte";
+import ProjectGrid from "#lib/ProjectGrid.svelte";
 </script>
 
 <svelte:head>

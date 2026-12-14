@@ -4,9 +4,9 @@
 </svelte:head>
 
 <script>
-    import ProjectGrid from "$lib/ProjectGrid.svelte";
-    import LinkProjectBox from "$lib/LinkProjectBox.svelte";
-    import IconsSvg from "$lib/IconsSvg.svelte";
+    import ProjectGrid from "#lib/ProjectGrid.svelte";
+    import LinkProjectBox from "#lib/LinkProjectBox.svelte";
+    import IconsSvg from "#lib/IconsSvg.svelte";
 </script>
 
 <ProjectGrid>
