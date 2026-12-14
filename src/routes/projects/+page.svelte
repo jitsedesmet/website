@@ -23,12 +23,12 @@
         {#snippet additionalLinks()}
             <IconsSvg name="laptopCode" height="30px"
                       href="https://2026-query-rewriting.demo.jitsedesmet.be"
-                      arialLabel="Try the SPARQL View Unfold demo live"
+                      ariaLabel="Try the SPARQL View Unfold demo live"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="npm" height="30px"
                       href="https://www.npmjs.com/package/sparql-view-unfold"
-                      arialLabel="SPARQL View Unfold on npm"
+                      ariaLabel="SPARQL View Unfold on npm"
                       --color-hover="var(--color-tertiary)"
             />
         {/snippet}
@@ -49,12 +49,12 @@
         {#snippet additionalLinks()}
             <IconsSvg name="github" height="30px"
                       href="https://github.com/comunica/traqula"
-                      arialLabel="Explore the source code of Traqula"
+                      ariaLabel="Explore the source code of Traqula"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="npm" height="30px"
                       href="https://www.npmjs.com/package/@traqula/parser-sparql-1-2"
-                      arialLabel="Traqula SPARQL 1.2 parser on npm"
+                      ariaLabel="Traqula SPARQL 1.2 parser on npm"
                       --color-hover="var(--color-tertiary)"
             />
         {/snippet}
@@ -75,7 +75,7 @@
         {#snippet additionalLinks()}
             <IconsSvg name="github" height="30px"
                       href="https://github.com/comunica/comunica"
-                      arialLabel="Explore the source code of Comunica"
+                      ariaLabel="Explore the source code of Comunica"
                       --color-hover="var(--color-tertiary)"
             />
         {/snippet}
@@ -93,7 +93,7 @@
         {#snippet additionalLinks()}
             <IconsSvg name="npm" height="30px"
                       href="https://www.npmjs.com/package/orset-rdf-store"
-                      arialLabel="OR-Set RDF Store on npm"
+                      ariaLabel="OR-Set RDF Store on npm"
                       --color-hover="var(--color-tertiary)"
             />
         {/snippet}
@@ -114,7 +114,7 @@
         {#snippet additionalLinks()}
             <IconsSvg name="github" height="30px"
                       href="https://github.com/jitsedesmet/mush-id"
-                      arialLabel="Explore the source code of mush-id"
+                      ariaLabel="Explore the source code of mush-id"
                       --color-hover="var(--color-tertiary)"
             />
         {/snippet}

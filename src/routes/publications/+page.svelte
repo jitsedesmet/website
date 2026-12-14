@@ -25,24 +25,24 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {#snippet additionalLinks()}
             <IconsSvg name="laptopCode" height="30px"
                       href="https://2026-query-rewriting.demo.jitsedesmet.be"
-                      arialLabel="Try the demo live"
+                      ariaLabel="Try the demo live"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="youtube" height="30px"
-                      arialLabel="look at the interoperability demo on YouTube"
+                      ariaLabel="look at the interoperability demo on YouTube"
                       href="https://youtu.be/x61_L3yFUlM"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of the demo"
+                      ariaLabel="Explore the source code of the demo"
                       href="https://github.com/jitsedesmet/2026-demo-construct-query-rewrite"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="fileA0" height="30px"
-                                  arialLabel="look at the poster for the demonstration"
+                                  ariaLabel="look at the poster for the demonstration"
                                   href="http://2026-semantics.poster.jitsedesmet.be/"
                                   target="_blank"
                                   --color-hover="var(--color-tertiary)"
@@ -62,7 +62,7 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="filePDF" height="30px"
-                      arialLabel="read the paper on arXiv"
+                      ariaLabel="read the paper on arXiv"
                       href="https://arxiv.org/pdf/2609.03441"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -83,18 +83,18 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {#snippet additionalLinks()}
             <IconsSvg name="npm" height="30px"
                       href="https://www.npmjs.com/package/orset-rdf-store"
-                      arialLabel="npm"
+                      ariaLabel="npm"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of the ORset RDF store"
+                      ariaLabel="Explore the source code of the ORset RDF store"
                       href="https://github.com/jitsedesmet/add-wins-OR-set-RDF-datastore"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="fileA0" height="30px"
-                      arialLabel="look at the poster for the ORset RDF Store"
+                      ariaLabel="look at the poster for the ORset RDF Store"
                       href="https://orset-rdf.poster.jitsedesmet.be/"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -114,18 +114,18 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="npm" height="30px"
-                      arialLabel="npm"
+                      ariaLabel="npm"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of Comunica MCP"
+                      ariaLabel="Explore the source code of Comunica MCP"
                       href="https://github.com/comunica/comunica-feature-mcp"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="fileA0" height="30px"
-                      arialLabel="look at the poster for the Comunica MCP demo"
+                      ariaLabel="look at the poster for the Comunica MCP demo"
                       href="https://rubensworks.github.io/poster-eswc2026-demo-comunica-mcp/"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -146,24 +146,24 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {#snippet additionalLinks()}
             <IconsSvg name="laptopCode" height="30px"
                       href="https://compose-parser-engine.demo.jitsedesmet.be/"
-                      arialLabel="Try the demo live"
+                      ariaLabel="Try the demo live"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="youtube" height="30px"
-                      arialLabel="look at the composability demo on YouTube"
+                      ariaLabel="look at the composability demo on YouTube"
                       href="https://youtu.be/7VFJGvxbRsI"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of the demo"
+                      ariaLabel="Explore the source code of the demo"
                       href="https://github.com/jitsedesmet/demo-mixed-composability"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="fileA0" height="30px"
-                      arialLabel="look at the poster for the Traqula and Comunica Composability Demo"
+                      ariaLabel="look at the poster for the Traqula and Comunica Composability Demo"
                       href="https://compose-parser-engine.poster.jitsedesmet.be/"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -184,18 +184,18 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {#snippet additionalLinks()}
             <IconsSvg name="npm" height="30px"
                       href="https://www.npmjs.com/package/@traqula/parser-sparql-1-2"
-                      arialLabel="npm"
+                      ariaLabel="npm"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of Traqula"
+                      ariaLabel="Explore the source code of Traqula"
                       href="https://github.com/comunica/traqula"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="slideshow" height="30px"
-                      arialLabel="slides used at the conference"
+                      ariaLabel="slides used at the conference"
                       href="https://traqula-resource.slides.jitsedesmet.be/"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
@@ -215,7 +215,7 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="slideshow" height="30px"
-                      arialLabel="slides used at the workshop"
+                      ariaLabel="slides used at the workshop"
                       href="https://idd-vision.slides.jitsedesmet.be/"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
@@ -234,7 +234,7 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="slideshow" height="30px"
-                      arialLabel="slides used at the workshop"
+                      ariaLabel="slides used at the workshop"
                       href="https://docs.google.com/presentation/d/e/2PACX-1vT1d3kEO0ymWCk-nemnkUO38CyIZCqD2ZNYSxieBBTY8yr2eyoAR2lkTnr_RsIvW14c6IUUWNhDet1O/pub?start=false&loop=false&delayms=3000"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
@@ -254,13 +254,13 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="slideshow" height="30px"
-                      arialLabel="slides used at the workshop"
+                      ariaLabel="slides used at the workshop"
                       href="https://modular-parsing.demo.jitsedesmet.be/"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of the parsers constructed during the demo"
+                      ariaLabel="Explore the source code of the parsers constructed during the demo"
                       href="https://github.com/jitsedesmet/2025-semdev-demo"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
@@ -279,13 +279,13 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {/snippet}
         {#snippet additionalLinks()}
             <IconsSvg name="slideshow" height="30px"
-                      arialLabel="slides used at ESWC 2025"
+                      ariaLabel="slides used at ESWC 2025"
                       href="https://phd-symposium-2025.slides.jitsedesmet.be/"
                       --color-hover="var(--color-tertiary)"
                       target="_blank"
             />
             <IconsSvg name="fileA0" height="30px"
-                      arialLabel="look at the poster for the PhD symposium"
+                      ariaLabel="look at the poster for the PhD symposium"
                       href="/posters/2025-phd-symp.pdf"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -305,24 +305,24 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
         {#snippet additionalLinks()}
             <IconsSvg name="laptopCode" height="30px"
                       href="https://sgf.demo.jitsedesmet.be/"
-                      arialLabel="Try the demo live"
+                      ariaLabel="Try the demo live"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="youtube" height="30px"
-                      arialLabel="look at the SGF demo on YouTube"
+                      ariaLabel="look at the SGF demo on YouTube"
                       href="https://youtu.be/4xJFaYyCSIg"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="github" height="30px"
-                      arialLabel="Explore the source code of the SGF update engine"
+                      ariaLabel="Explore the source code of the SGF update engine"
                       href="https://github.com/jitsedesmet/sgv-update-engine"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
             />
             <IconsSvg name="fileA0" height="30px"
-                      arialLabel="look at the poster for the SGF demo"
+                      ariaLabel="look at the poster for the SGF demo"
                       href="/posters/2025-demo-sgf.pdf"
                       target="_blank"
                       --color-hover="var(--color-tertiary)"
@@ -331,14 +331,3 @@ import ProjectGrid from "#lib/ProjectGrid.svelte";
     </LinkProjectBox>
 
 </ProjectGrid>
-
-<style>
-    img {
-        height: 200px;
-        place-self: center;
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain;
-        border-radius: 10px;
-    }
-</style>
