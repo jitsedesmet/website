@@ -1,5 +1,5 @@
 import type { RequestHandler } from '@sveltejs/kit';
-import { blogPosts } from '$lib/blog-posts.js';
+import { blogPosts } from '#lib/blog-posts.js';
 
 function escapeXml(str: string): string {
     return str

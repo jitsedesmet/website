@@ -1,5 +1,5 @@
 <script>
-    import IconsSvg from "$lib/IconsSvg.svelte";
+    import IconsSvg from "#lib/IconsSvg.svelte";
     import { resolve } from '$app/paths';
 </script>
 

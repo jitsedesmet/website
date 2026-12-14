@@ -1,6 +1,6 @@
 <script lang="ts">
     import type {Snippet} from "svelte";
-    import IconsSvg from "$lib/IconsSvg.svelte";
+    import IconsSvg from "#lib/IconsSvg.svelte";
 
     interface Props {
         additionalLinks?: Snippet;
